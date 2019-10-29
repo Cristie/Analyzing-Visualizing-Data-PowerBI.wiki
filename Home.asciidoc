@@ -1,4 +1,4 @@
-Welcome to the Analyzing-Visualizing-Data-PowerBI wiki!
+Welcome to the https://github.com/Cristie/Analyzing-Visualizing-Data-PowerBI[Analyzing-Visualizing-Data-PowerBI] wiki.
 
 https://www.edx.org/course/analyzing-and-visualizing-data-with-power-bi-5[Analyzing and Visualizing Data with Power BI]
 
